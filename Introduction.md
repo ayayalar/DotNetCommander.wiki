@@ -12,6 +12,11 @@ I think it is best explained by an example.
 
 ### Example
 
+* **Request**: This is the input to the commander. It can be as simple as a DTO, view model, etc.
+* **Model**: Represent the domain (sub-domain) aggregate root. Model must inherit from `AggregateRoot`
+* **Command**: Command is where your application logic should be located.
+* **Commander** Orchestrates everything. It takes an input, executes command(s), and returns an output which is the Model.
+
 #### `RequestProductInformation.cs` represents the request for the commander.
 ```csharp
 class RequestProductInformation
