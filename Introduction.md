@@ -12,6 +12,8 @@ I think it is best explained by an example.
 
 ### Example
 
+Lets starts with some of the basic common terminology of Commander.
+
 * **Request**: This is the input to the commander. It can be as simple as a DTO, view model, etc.
 * **Model**: Represent the domain (sub-domain) aggregate root. Model must inherit from `AggregateRoot`
 * **Command**: Command(s) is where your application logic should be located. 
