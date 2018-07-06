@@ -32,7 +32,7 @@ class RequestProductInformation
 }
 ```
 
-#### `Product.cs` represents the `Model` from the commander. Notice inherits from `AggregateRoot`
+#### `Product.cs` represents the `Model`. Notice inherits from `AggregateRoot`
 ```csharp
 class Product : AggregateRoot
 {
