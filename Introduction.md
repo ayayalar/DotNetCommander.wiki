@@ -61,7 +61,7 @@ class BasicCommand : Command<RequestProductInformation, Product>
 }
 ```
 
-### Execute the command
+### Execute commander
 #### You can have multiple commands executed by the Commander.
 ```csharp
 var request = new RequestProductInformation("Test");
