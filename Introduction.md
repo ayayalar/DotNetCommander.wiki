@@ -14,10 +14,10 @@ I think it is best explained by an example.
 
 * **Request**: This is the input to the commander. It can be as simple as a DTO, view model, etc.
 * **Model**: Represent the domain (sub-domain) aggregate root. Model must inherit from `AggregateRoot`
-* **Command**: Command is where your application logic should be located.
+* **Command**: Command(s) is where your application logic should be located. 
 * **Commander** Orchestrates everything. It takes an input, executes command(s), and returns an output which is the Model.
 
-#### `RequestProductInformation.cs` represents the request for the commander.
+#### `RequestProductInformation.cs` represents the `Request` for the commander.
 ```csharp
 class RequestProductInformation
 {
@@ -30,7 +30,7 @@ class RequestProductInformation
 }
 ```
 
-#### `Product.cs` represents the response from the commander. The model must be marked as `AggregateRoot`
+#### `Product.cs` represents the `Model` from the commander. Notice inherits from `AggregateRoot`
 ```csharp
 class Product : AggregateRoot
 {
@@ -41,8 +41,7 @@ class Product : AggregateRoot
 }
 ```
 
-### Command fetches the product information. 
-#### You can think of the Command as `Command<Input, Output>`
+### `Command` fetches the product information. 
 
 ```csharp
 class BasicCommand : Command<RequestProductInformation, Product>
