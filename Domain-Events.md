@@ -17,7 +17,7 @@ class SaveProductInformation: Command<Request, Model>
     {            
         var model = _repo.GetProduct(Request.Id);
         model.Update(Request.Price);
-        RaiseEvent(new Event(new PriceChangedEvent(model.Id, model.Price)));
+        RaiseEvent(new PriceChangedEvent(model.Id, model.Price)));
 
         return model;
     }
