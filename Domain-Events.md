@@ -28,6 +28,7 @@ class SaveProductInformation: Command<Request, Model>
 ```csharp
 class CommandUpdateProductPriceCategory: Command<Request, Model>
 {
+    // Register command to handle the event.
     public override void Init() => HandleEvent<PriceChangedEvent>();
 
     public CommandUpdateProductPriceCategory(Repo repo)
@@ -37,6 +38,7 @@ class CommandUpdateProductPriceCategory: Command<Request, Model>
 
     public override Product Handle()
     {
+        // Get event data.
         var @event = GetEvent<PriceChangedEvent>();
 
         _repo.UpdateProductPriceCategory(@event.Id, @event.Price)
