@@ -1,6 +1,6 @@
 Domain Events allow you to communicate your changes explicitly. Commands can raise and handle domain events.
 
-#### Example
+#### Example:
 
 ##### Following command fetches the product information, updates its price and raises an event.
 ```csharp
