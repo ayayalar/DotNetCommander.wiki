@@ -43,7 +43,7 @@ class Product : AggregateRoot
 }
 ```
 
-### `Command` fetches the product information. 
+#### `Command` fetches the product information. 
 
 ```csharp
 class BasicCommand : Command<RequestProductInformation, Product>
@@ -63,8 +63,8 @@ class BasicCommand : Command<RequestProductInformation, Product>
 }
 ```
 
-### Execute commander
-#### You can have multiple commands executed by the Commander. In our example there is just one that we created earlier.
+#### Execute commander
+##### You can have multiple commands executed by the Commander. In our example there is just one that we created earlier.
 
 ```csharp
 var request = new RequestProductInformation("Test");
