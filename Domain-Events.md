@@ -1,4 +1,4 @@
-Domain Events are used to communicate your changes explicitly. Commands can raise and handle domain events.
+Domain Events are used to communicate your changes explicitly. Commands raise and handle domain events.
 
 #### Example:
 
