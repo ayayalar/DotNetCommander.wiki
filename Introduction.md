@@ -2,7 +2,7 @@
 
 Commander is a library that combines command pattern with DDD practices. 
 
-Download here [DotNetCommander](https://www.nuget.org/packages/DotNetCommander/)
+
 
 ```
 PM> Install-Package DotNetCommander
