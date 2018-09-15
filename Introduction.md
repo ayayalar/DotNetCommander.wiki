@@ -1,6 +1,6 @@
 ## Commander
 
-Commander is library that combines command pattern, with DDD practices. 
+Commander is a library that combines command pattern, with DDD practices. 
 
 Download here [DotNetCommander](https://www.nuget.org/packages/DotNetCommander/)
 
