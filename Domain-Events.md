@@ -27,7 +27,7 @@ class SaveProductInformation: Command<Request, Model>
 
 ##### Following command handles the raised event.
 ```csharp
-class CommandUpdateProductPriceCategory: Command<Request, Model>
+class UpdateProductPriceCategory: Command<Request, Model>
 {
     // Register command to handle raised event.
     public override void Init() => HandleEvent<PriceChangedEvent>();
