@@ -29,7 +29,7 @@ class SaveProductInformation: Command<Request, Model>
 ```csharp
 class CommandUpdateProductPriceCategory: Command<Request, Model>
 {
-    // Register command to handle the event.
+    // Register command to handle raised event.
     public override void Init() => HandleEvent<PriceChangedEvent>();
 
     public CommandUpdateProductPriceCategory(Repo repo)
