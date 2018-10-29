@@ -8,8 +8,6 @@ Commander is a library that combines command pattern with DDD practices.
 PM> Install-Package DotNetCommander
 ```
 
-### Example:
-
 Lets starts with some of the basic common terminology of Commander.
 
 * **Request**: This is the input to the commander. It can be as simple as a DTO, view model, etc.
@@ -17,7 +15,9 @@ Lets starts with some of the basic common terminology of Commander.
 * **Command**: Command(s) is where your application logic is located. 
 * **Commander** Orchestrates everything. It takes an input (`Request`), executes command(s), and returns an output which is the `Model`.
 
-#### `RequestProductInformation.cs` represents the `Request` for the commander.
+### Example:
+
+`RequestProductInformation.cs` represents the `Request` for the commander.
 ```csharp
 class RequestProductInformation
 {
