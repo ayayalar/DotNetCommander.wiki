@@ -67,6 +67,6 @@ class BasicCommand : Command<ProductInformationRequest, Product>
 ```csharp
 var request = new ProductInformationRequest("Test");
 
-var commander = new Commander<RequestProductInformation, Product>(request);
+var commander = new Commander<ProductInformationRequest, Product>(request);
 var product = commander.Execute(BasicCommand.Instance(Repo.Instance()));
 ```
