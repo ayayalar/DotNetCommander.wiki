@@ -17,11 +17,11 @@ Lets starts with some of the basic common terminology of Commander.
 
 ### Example:
 
-`RequestProductInformation.cs` represents the `Request` for the commander.
+`ProductInformationRequest.cs` represents the `Request` for the commander.
 ```csharp
-class RequestProductInformation
+class ProductInformationRequest
 {
-    public RequestProductInformation(string name)
+    public ProductInformationRequest(string name)
     {
         Name = name;
     }
@@ -44,7 +44,7 @@ class Product : AggregateRoot
 #### `Command` fetches the product information. 
 
 ```csharp
-class BasicCommand : Command<RequestProductInformation, Product>
+class BasicCommand : Command<ProductInformationRequest, Product>
 {
     private readonly Repo _repo;
     public static BasicCommand Instance(Repo repo) => new BasicCommand(repo);
@@ -65,7 +65,7 @@ class BasicCommand : Command<RequestProductInformation, Product>
 ##### You can have multiple commands executed by the Commander. In our example there is just one that we created earlier.
 
 ```csharp
-var request = new RequestProductInformation("Test");
+var request = new ProductInformationRequest("Test");
 
 var commander = new Commander<RequestProductInformation, Product>(request);
 var product = commander.Execute(BasicCommand.Instance(Repo.Instance()));
