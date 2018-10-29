@@ -13,8 +13,8 @@ PM> Install-Package DotNetCommander
 Lets starts with some of the basic common terminology of Commander.
 
 * **Request**: This is the input to the commander. It can be as simple as a DTO, view model, etc.
-* **Model**: Represent the domain (sub-domain) aggregate root. Model must inherit from `AggregateRoot`
-* **Command**: Command(s) is where your application logic should be located. 
+* **Model**: Represents the domain (sub-domain) aggregate root. Model must inherit from `AggregateRoot`
+* **Command**: Command(s) is where your application logic is located. 
 * **Commander** Orchestrates everything. It takes an input (`Request`), executes command(s), and returns an output which is the `Model`.
 
 #### `RequestProductInformation.cs` represents the `Request` for the commander.
