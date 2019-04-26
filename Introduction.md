@@ -34,7 +34,11 @@ class ProductInformationRequest
 ```csharp
 class Product : AggregateRoot
 {
-    public int Id { get; }
+    public Product(long id)
+    {
+        Id = id;
+    }
+
     public string Name { get; }
     public string Description { get; }
     public decimal Price { get; }
