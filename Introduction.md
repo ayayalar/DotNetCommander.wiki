@@ -2,8 +2,6 @@
 
 Commander is a library that combines command pattern with DDD practices. 
 
-[![Build Status](https://dev.azure.com/ayayalar/ayayalar/_apis/build/status/ayayalar.Commander?branchName=master)](https://dev.azure.com/ayayalar/ayayalar/_build/latest?definitionId=4&branchName=master)
-
 ```
 PM> Install-Package DotNetCommander
 ```
@@ -14,6 +12,8 @@ Lets starts with some of the basic common terminology of Commander.
 * **Model**: Represents the domain (sub-domain) aggregate root. Model must inherit from `AggregateRoot`
 * **Command**: Command(s) is where your application logic is located. 
 * **Commander** Orchestrates everything. It takes an input (`Request`), executes command(s), and returns an output which is the `Model`.
+
+[![Build Status](https://dev.azure.com/ayayalar/ayayalar/_apis/build/status/ayayalar.Commander?branchName=master)](https://dev.azure.com/ayayalar/ayayalar/_build/latest?definitionId=4&branchName=master)
 
 ### Example:
 
