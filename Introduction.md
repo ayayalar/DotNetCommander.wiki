@@ -2,7 +2,7 @@
 
 Commander is a library that combines command pattern with DDD practices. 
 
-
+[![Build Status](https://dev.azure.com/ayayalar/ayayalar/_apis/build/status/ayayalar.Commander?branchName=master)](https://dev.azure.com/ayayalar/ayayalar/_build/latest?definitionId=4&branchName=master)
 
 ```
 PM> Install-Package DotNetCommander
